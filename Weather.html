@@ -1,0 +1,45 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app </title>
+    <link rel="stylesheet" href="Weather.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Weather</div>
+        <div class="serch-bar">
+            <input type="search" placeholder="Search The City" id="search" >
+            <button type="submit" onclick="getWeather();" >Search</button>
+        </div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Forecast</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>Weather for delhi </h1>
+        <div class="min-box">
+            <p>Weather details</p>
+            <hr>
+            <ul>
+                <li><span id="delhi-temperature"></span></li>
+                <li><span id="delhi-feels_like"></span></li>
+                <li><span id="delhi-temp_min"></span></li>
+                <li><span id="delhi-temp_max"></span></li>
+                <li><span id="delhi-pressure"></span></li>
+                <li><span id="delhi-humidity"></span></li>
+                <li><span id="delhi-wind"></span></li>
+                <li><span id="delhi-weather-desc"></span></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="Weather.js"></script>
+</body>
+
+</html>
